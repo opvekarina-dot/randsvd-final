@@ -1,0 +1,6 @@
+tol,runs,median_iter,criterion_met,iteration_limit,attained,criterion_misses
+0.1,30,5.0,30,0,30,0
+0.03,30,6.0,30,0,30,0
+0.01,30,7.0,30,0,30,0
+0.003,30,8.0,30,0,30,0
+0.001,30,9.0,30,0,29,1
