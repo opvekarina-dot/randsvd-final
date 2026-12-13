@@ -4,7 +4,7 @@
 
 > **仓库链接**：<https://github.com/opvekarina-dot/randsvd-final>
 >
-> **最终提交 commit ID**：`$Format:%H$`（随包 README 中已由 `git archive` 展开为归档提交号）
+> **最终提交 commit ID**：`52430051f23401de47b73e35e038c31a3cb62325`（随包 README 中已由 `git archive` 展开为归档提交号）
 
 ## 成员与分工
 
